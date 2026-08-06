@@ -1,0 +1,4 @@
+interface:
+  display_name: "Banner Design"
+  short_description: "Design clear multi-format banners and campaign graphics"
+  default_prompt: "Use $banner-design to plan and create a clear, brand-consistent banner family for this campaign."
